@@ -24,12 +24,13 @@ I kept a simple pattern: the VLAN ID matches the third octet of the subnet.
 
 **Wi-Fi.** The IoT VLAN has its own 2.4 GHz WPA2 SSID. I left IPv6 off on the IoT network so my IPv4 block rules can't be bypassed over IPv6.
 
-**Gateway ACLs (stateful).** VLANs only separate traffic at Layer 2. The router will happily route between them until you tell it not to, so I added deny rules on the gateway:
+**Gateway ACLs (stateful).** I added deny rules on the gateway:
 
-- Block IoT to LAN
-- Block IoT to Guest
+- Allow guests to TVs
 - Block Guest to LAN
-- TODO (David): confirm whether "Block Guest to IoT" is also in place
+- Block IoT to Guest
+- Block Guest to IoT
+- Block Guest to LAN
 
 Because the rules are stateful, my main LAN can still start connections into IoT and Guest (for example, my PC reaching a bulb), but the untrusted side can only reply.
 
