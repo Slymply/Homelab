@@ -8,7 +8,9 @@ Mosquitto is an MQTT message broker. Devices and apps publish messages to it, an
 
 ## Why I run it
 
-Home Assistant uses it for integrations that speak MQTT. The main one for me is PC control: an agent on my Windows PC listens for shutdown, sleep and restart commands from Home Assistant through Mosquitto. (Power on uses Wake-on-LAN instead, because a PC that's off can't listen to MQTT.)
+My main PC is tucked into a corner of my room, mounted up off the floor on a shelf, which makes the power button hard to reach. I needed a way to turn it on, shut it down, restart it or put it to sleep remotely. Home Assistant handles this in two ways. It turns the PC on with Wake-on-LAN, and it shuts it down, restarts it or puts it to sleep through HASS.Agent, an agent on the PC that talks to Home Assistant over MQTT.
+
+[See photo of my PC Setup](../homeassistant/)
 
 | Item | Details |
 |---|---|
