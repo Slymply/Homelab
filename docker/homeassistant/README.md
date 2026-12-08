@@ -17,7 +17,7 @@ It keeps my smart devices under local control from one place, so I don't need a 
 | IoT VLAN 40 | ens19, 192.168.40.2 |
 | Related containers | [Matter Server](../matter-server/), [Mosquitto](../mosquitto/) |
 
-**PC control:** power on uses Wake-on-LAN. Shutdown, sleep and restart go through an agent on the PC that talks to Home Assistant over MQTT (TODO (David): confirm the agent is HASS.Agent).
+**PC control:** I have my main pc currently tucked into the corner of my room, suspended in the air, which makes it difficult to physically reach the power button. I needed a way to remotely turn my pc on, off, restart, or sleep. I've decided to give Home Assistant the function to do just this through an agent on the PC that talks to Home Assistant over MQTT. Agent is HASS.agent
 
 ## Notes and fixes log
 
