@@ -16,6 +16,7 @@ One bookmark gets me to everything in my lab instead of remembering IP addresses
 | Network mode | Bridge (port 3000 published on the VM) |
 | Image | `ghcr.io/gethomepage/homepage:latest` |
 
+![Homepage Screenshot](homepage.png)
 
 
 ## Notes and fixes log
