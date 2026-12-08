@@ -64,4 +64,3 @@ The Shield would now get a 192.168.30.x address, and the switch port decides the
 - Change end-device ports (like my Debian server's port) from trunk to access, and disable unused ports.
 - Prune trunks to only the VLANs each link needs (for example, the Proxmox port only needs VLANs 1 and 40).
 - Remove the leftover ufw rule for UDP 4002, which was for the Govee LAN API my bulbs don't use.
-- TODO (David): decide what to do with my two Govee light strips. They are controlled by SignalRGB on my PC, so moving them to VLAN 40 needs a narrow ACL exception or a move to Home Assistant control.
