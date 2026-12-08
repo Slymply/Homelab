@@ -6,9 +6,13 @@ My personal home lab runs Proxmox, TrueNAS, Active Directory, Omada VLANs, Home 
 
 ## Why this repo exists
 
-**A showcase.** Each project has a write-up covering the problem I noticed, what I built to solve it, how I tested it, and what I learned. If you're an employer, that's the best way to see how I think and troubleshoot.
+Each project has a write-up covering the problem I noticed, what I built to solve it, how I tested it, and what I learned. If you're an employer, that's the best way to see how I think and troubleshoot.
 
-**My logbook.** I use it to track what's running, record configuration changes, keep my network and IP plan current, and write down fixes so the next time something breaks, I already have the answer.
+I use it to track what's running, record configuration changes, keep my network and IP plan current, and write down fixes so the next time something breaks, I already have the answer.
+
+## How it started
+
+My lab began with a favour for family. When my sister got married, she needed a safe place to keep her wedding photos, so I built a server from old PC parts, installed Proxmox, and ran TrueNAS as my first VM. It has grown from there. [Read the full story](proxmox-truenas/).
 
 ## Projects
 
