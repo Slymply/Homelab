@@ -13,10 +13,9 @@ It gives me a quick visual view of every container and its status, which is hand
 | Item | Details |
 |---|---|
 | Runs on | Docker on my Ubuntu VM (Proxmox) |
-| Network mode | TODO (David): confirm bridge mode |
-| Version | TODO (David): add the version |
+| Network mode | Bridge (Docker's default bridge network, ports 8000 and 9000 published on the VM) |
+| Image | `portainer/portainer-ce:2.20.3` (Community Edition) |
 
 ## Notes and fixes log
 
-- **Protected from the IoT VLAN.** Portainer can control every container, so it's one of the most sensitive services I run. Docker's published ports skip ufw's normal rules, so I added a DOCKER-USER rule that drops new connections from the IoT interface. I can see the rule working in the packet counters of `sudo iptables -L DOCKER-USER -n -v`.
-- TODO (David): add your own fixes as they happen (date, problem, fix).
+- **Protected from the IoT VLAN.** Portainer can control every container, so it's one of the most sensitive services I run. Docker's published ports skip ufw's normal rules, so I added a DOCKER-USER rule that drops new connections from the IoT interface.
