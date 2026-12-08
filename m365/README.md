@@ -6,11 +6,11 @@
 
 ## The problem I noticed
 
-My Active Directory lab covers on-premises accounts, but a big share of today's help desk tickets are cloud tickets: new accounts and licences, MFA resets, shared mailboxes, leavers, and "Outlook or Teams won't sign in". I use Microsoft 365 every day as an end user at work, and I wanted to learn the admin side.
+My Active Directory lab covers on-premises accounts, but a big share of today's help desk tickets are cloud tickets. I use Microsoft 365 every day as an end user at work, and I wanted to learn the admin side.
 
 ## What I built
 
-- A Microsoft 365 Business Premium trial tenant, started November 25, 2026, with recurring billing turned off on day one so it simply expires.
+- A Microsoft 365 Business Premium trial tenant, started November 25, 2026, with recurring billing turned off on day one so I don't get charged.
 - An admin account protected by MFA (Microsoft Authenticator).
 - Test staff accounts matching my AD lab users, each with a Business Premium licence and a department set.
 - A Microsoft 365 group for the Sales team and an "All Staff" distribution list.
@@ -21,7 +21,7 @@ I manage everything from the admin centres on my own PC: Microsoft 365 admin, En
 
 ## How I tested it
 
-I worked through Tier 1 drill tickets, fixing each one in the admin centres and checking the result on PC01 or in a private browser window:
+I had Claude generate typical Tier 1 tickets. I worked through these tickets, fixing each one in the admin centres and checking the result on PC01 or in a private browser window:
 
 | Drill | What I did |
 |---|---|
@@ -35,7 +35,9 @@ I worked through Tier 1 drill tickets, fixing each one in the admin centres and 
 
 I wrote a short ticket note for each one.
 
-TODO (David): list any drills you skipped, and add a screenshot or two (with names and addresses blurred).
+**Screenshots** (Sensitive info scrubbed)
+![Microsoft 365](microsoft365.png)
+![Entra ID](entraid.png)
 
 ## Lessons learned
 
@@ -49,5 +51,5 @@ TODO (David): list any drills you skipped, and add a screenshot or two (with nam
 
 ## Next
 
-- The trial ends around December 25, 2026. Before then I'll save my ticket notes and screenshots.
+- The trial ends around December 25, 2026. Will try to re-new
 - Later: Entra Connect Sync, to sync AD users to Microsoft 365 the way hybrid organisations do.
