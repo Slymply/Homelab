@@ -13,10 +13,11 @@ One bookmark gets me to everything in my lab instead of remembering IP addresses
 | Item | Details |
 |---|---|
 | Runs on | Docker on my Ubuntu VM (Proxmox) |
-| Network mode | TODO (David): confirm bridge mode |
-| What's on it | TODO (David): list the services and widgets |
+| Network mode | Bridge (port 3000 published on the VM) |
+| Image | `ghcr.io/gethomepage/homepage:latest` |
+
+
 
 ## Notes and fixes log
 
 - **Protected from the IoT VLAN.** Docker's published ports skip ufw's normal rules, so I added a DOCKER-USER rule that drops new connections arriving from the IoT interface.
-- TODO (David): add your own fixes as they happen (date, problem, fix).
