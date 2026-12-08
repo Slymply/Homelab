@@ -20,7 +20,4 @@ My main PC is tucked into a corner of my room, mounted up off the floor on a she
 
 ## Notes and fixes log
 
-- **Matter doesn't use MQTT.** I first thought Mosquitto was there for my Matter bulbs. It isn't. Matter is handled by the [Matter Server](../matter-server/).
-- **The IoT VLAN can't reach it.** The server's firewall denies new connections from the IoT interface (ufw for host networking, the DOCKER-USER chain for bridge mode). If I ever move MQTT devices to the IoT VLAN, they will need a narrow exception for port 1883.
 - **The broker should require a login.** An open broker would let anything on the network publish fake states or commands. TODO (David): confirm `allow_anonymous false` and a password file are set.
-- TODO (David): add your own fixes as they happen (date, problem, fix).
