@@ -21,4 +21,3 @@ Matter gives me local control of the bulbs without depending on the vendor's clo
 - **My bulbs use Matter, not the Govee LAN API.** I first watched UDP ports 4001 to 4003 with tcpdump and saw nothing from the bulbs, even though Home Assistant still controlled the test bulb. Capturing `udp port 5540 or udp port 5353` on the IoT interface showed the real traffic: Matter over IPv6 link-local addresses.
 - **Matter works on my IoT VLAN even with IPv6 off on the router.** Every interface gets an IPv6 link-local (fe80::) address automatically, and that works within the VLAN without any router.
 - **No extra firewall rule needed.** The bulb listens on UDP 5540, and Home Assistant connects from a random high port. Since Home Assistant starts the session, the server's stateful firewall lets the bulb's replies back in.
-- TODO (David): add your own fixes as they happen (date, problem, fix).
