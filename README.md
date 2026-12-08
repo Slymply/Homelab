@@ -10,6 +10,8 @@ Each project has a write-up covering the problem I noticed, what I built to solv
 
 I use it to track what's running, record configuration changes, keep my network and IP plan current, and write down fixes so the next time something breaks, I already have the answer.
 
+![Homelab Photo](server.jpg)
+
 ## How it started
 
 My lab began with a favour for family. When my sister got married, she needed a safe place to keep her wedding photos, so I built a server from old PC parts, installed Proxmox, and ran TrueNAS as my first VM. It has grown from there. [Read the full story](proxmox-truenas/).
