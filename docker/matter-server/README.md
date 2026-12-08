@@ -13,8 +13,9 @@ Matter gives me local control of the bulbs without depending on the vendor's clo
 | Item | Details |
 |---|---|
 | Runs on | Docker on my Ubuntu VM (Proxmox), alongside [Home Assistant](../homeassistant/) |
-| Network mode | TODO (David): confirm host networking |
+| Network mode | Host (needed so it can use the VM's IoT interface and IPv6 link-local addresses directly) |
 | Devices | Govee bulbs on IoT VLAN 40 |
+| Image | `ghcr.io/matter-js/matterjs-server:stable` |
 
 ## Notes and fixes log
 
