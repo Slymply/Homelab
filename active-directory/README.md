@@ -32,7 +32,7 @@ A small Windows domain running as two VMs on my Proxmox host.
 I chose `.internal` instead of `.local` because `.local` clashes with mDNS, which Home Assistant uses on my network.
 
 ![OU List Screenshot](OU-list.png)
-(I've blacked out last names because these are real people)
+(Sensitive information scrubbed)
 
 ## How I tested it
 
