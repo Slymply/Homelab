@@ -13,8 +13,8 @@ Without a controller, every switch and access point has to be configured one at 
 | Item | Details |
 |---|---|
 | Runs on | Docker on my Ubuntu VM (Proxmox) |
-| Network mode | TODO (David): confirm host networking |
-| Image and version | TODO (David): add the image name and controller version |
+| Network mode | Host (uses the VM's own network, so devices reach it on the VM's IP) |
+| Image and version | `mbentley/omada-controller:6.2` (Omada controller v6.2) |
 
 ## Notes and fixes log
 
@@ -23,4 +23,3 @@ Without a controller, every switch and access point has to be configured one at 
 - **Access or Trunk is worked out, not set.** Omada shows a port as Access when it only allows its native network (Tagged Networks = Block All). Anything else shows as Trunk.
 - **Never change the native network on AP or Proxmox ports.** The APs and this controller's host talk to each other untagged on the main LAN. Moving them would cut them off from the controller.
 - **Easy Managed switches** (like the ES208GP) need Easy Managed switch support turned on for the site before they can be adopted.
-- TODO (David): add your own fixes as they happen (date, problem, fix).
