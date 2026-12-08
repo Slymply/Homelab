@@ -26,7 +26,7 @@
 | 102 (DC01) | Windows Server 2025 | [Active Directory](../active-directory/) domain controller |
 | 103 (PC01) | Windows 11 Enterprise | Domain-joined test PC |
 
-
+![Proxmox Screenshot](proxmox.png)
 
 ## Lessons learned
 
