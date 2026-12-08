@@ -6,7 +6,7 @@
 
 ## The problem I noticed
 
-My Active Directory lab covers on-premises accounts, but a big share of today's help desk tickets are cloud tickets. I use Microsoft 365 every day as an end user at work, and I wanted to learn the admin side.
+My Active Directory lab covers on-prem accounts, but a big share of today's help desk tickets are cloud tickets. I use Microsoft 365 every day as an end user at work, and I wanted to learn the admin side.
 
 ## What I built
 
@@ -47,9 +47,8 @@ I wrote a short ticket note for each one.
 - **MFA resets are a social engineering target.** "I lost my phone" is a classic attacker line, so identity checks matter most here.
 - **The new Outlook doesn't auto-map shared mailboxes.** On PC01 I had to add the Service Desk mailbox by hand.
 - **Check the username field carefully when creating users.** One test user was created with the wrong username and needed renaming. A shared mailbox's primary address can also differ from the name shown for its hidden user account.
-- **Turn off recurring billing on day one** of any trial.
 
 ## Next
 
-- The trial ends around December 25, 2026. Will try to re-new
+- The trial ends around December 25, 2026. Will try to re-new.
 - Later: Entra Connect Sync, to sync AD users to Microsoft 365 the way hybrid organisations do.
