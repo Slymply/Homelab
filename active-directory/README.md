@@ -36,7 +36,7 @@ I chose `.internal` instead of `.local` because `.local` clashes with mDNS, whic
 
 ## How I tested it
 
-I worked through six Tier 1 drill tickets in Active Directory Users and Computers, and checked each fix by signing in on PC01:
+I had Claude generate me common Tier 1 drills. I worked through these drill tickets in Active Directory Users and Computers, and checked each fix by signing in on PC01:
 
 | Drill | What I did | How I checked it |
 |---|---|---|
@@ -53,10 +53,10 @@ I wrote a short ticket note for each drill (issue, what I checked, action, resul
 
 - **DNS is everything in AD.** PCs find the domain through DNS, so the PC must point at the domain controller before it can join. The domain controller points at itself, never at a public DNS server.
 - **Disable, don't delete.** A disabled account can come back if the person returns or a manager needs their files.
-- **Group changes apply at the next sign-in.** That's why "you added me but it still doesn't work" is so common.
+- **Group changes apply at the next sign-in.** Apparently "you added me but it still doesn't work" is common.
 - **Find the cause of a lockout.** An old password saved on a phone or a mapped drive will just lock the account again.
 - **OUs are protected from accidental deletion by default.** I hit an "insufficient permissions" error deleting one I made by mistake. The fix was turning on Advanced Features and unticking the protection on the Object tab.
-- **Proxmox gotchas for Windows 11:** the CPU type must be `host` (the default `kvm64` caused a boot loop), the OS type must be Windows, and on my older Proxmox version the EFI disk needed pre-enrolled keys turned off. I also had to add the VirtIO driver CD by hand.
+- **Proxmox gotchas for Windows 11:** Had Claude help me through this. Forgot to change a few settings. The CPU type when creating my VMs. The CPU type must be `host` (the default `kvm64` caused a boot loop), the OS type must be Windows, and on my older Proxmox version the EFI disk needed pre-enrolled keys turned off. I also had to add the VirtIO driver CD by hand.
 - **Avoid symbols in passwords when typing through the Proxmox console.** It can send the wrong character.
 
 ## Next
