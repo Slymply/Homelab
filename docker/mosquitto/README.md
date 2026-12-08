@@ -16,8 +16,9 @@ My main PC is tucked into a corner of my room, mounted up off the floor on a she
 |---|---|
 | Runs on | Docker on my Ubuntu VM (Proxmox) |
 | Port | 1883 (MQTT) |
-| Network mode | TODO (David): host or bridge, check with `docker ps --format 'table {{.Names}}\t{{.Ports}}'` |
+| Network mode | Bridge (its own Docker network, port 1883 published on the VM) |
+| Image | `eclipse-mosquitto:2` |
 
 ## Notes and fixes log
 
-- **The broker should require a login.** An open broker would let anything on the network publish fake states or commands. TODO (David): confirm `allow_anonymous false` and a password file are set.
+- **The broker should require a login.** An open broker would let anything on the network publish fake states or commands.
